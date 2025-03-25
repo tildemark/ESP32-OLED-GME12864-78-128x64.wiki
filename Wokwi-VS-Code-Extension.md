@@ -1,20 +1,35 @@
 # Wokwi VS Code Extension
 
-This page explains how to integrate Wokwi with VS Code for ESP32 and OLED display development.
+This page explains how to integrate Wokwi with VS Code for ESP32 and OLED display development using the official Wokwi extension.
 
-**Important Note:** As of right now, there is no official Wokwi extension for VS Code. Therefore, this page will explain how to use Wokwi effectively with VS Code, and will be updated if an official extension becomes available.
+## Installation
+
+1.  **Open VS Code:** Launch your VS Code editor.
+2.  **Go to Extensions:** Click on the Extensions icon in the Activity Bar on the side of VS Code (or press Ctrl+Shift+X).
+3.  **Search for Wokwi:** In the Extensions search bar, type "Wokwi".
+4.  **Install the Extension:** Find the "Wokwi" extension (by Wokwi) and click "Install".
+5.  **Reload VS Code:** If prompted, reload VS Code to complete the installation.
 
 ## Using Wokwi with VS Code
 
-While a direct Wokwi extension is not available for VS Code, you can still integrate Wokwi into your development process. Here's how:
+The official Wokwi extension provides a streamlined way to simulate your projects directly within VS Code.
 
-1.  **Develop in VS Code:**
+1.  **Wokwi License Setup:**
+    * **License Required:** Wokwi requires a license to edit the `diagram.json` file.
+    * **Get a License:**
+        * After installing the Wokwi extension for VS Code, open the `diagram.json` file.
+        * Wokwi will prompt you to obtain a license. Click the provided link.
+        * Create an account on the Wokwi website.
+        * Generate a license on the Wokwi website.
+        * Wokwi will prompt you to open VS Code. Allow it to do so.
 
-    * Use VS Code with PlatformIO for your ESP32 code development.
-    * This provides a robust environment for coding, library management, and compiling.
+2.  **Open `diagram.json`:**
+    * The `diagram.json` file in your project's root defines your hardware setup.
+    * Open this file in VS Code.
+    * The extension will open the diagram in a web view within VS Code.
+    * **Important:** You cannot directly edit the diagram within VS Code. You must edit it on the Wokwi website and then copy/paste the updated `diagram.json` content back into your VS Code file.
 
-2.  **Configure `wokwi.toml`:**
-
+3.  **Configure `wokwi.toml`:**
     * In the root of your project files, you'll find a `wokwi.toml` file.
     * This file contains settings for Wokwi integration.
     * **Important:** You'll need to update the `firmware` and `elf` paths in this file to match your project's build output.
@@ -33,39 +48,23 @@ While a direct Wokwi extension is not available for VS Code, you can still integ
         elf = '.pio\build\esp32dev\firmware.elf'
         ```
 
-3.  **Simulate in Wokwi (Web-Based):**
+4.  **Simulate:**
+    * The Wokwi extension should automatically detect your project and run the simulation.
+    * You can interact with the simulation within the VS Code web view.
 
-    * Wokwi is primarily a web-based simulator. Therefore, you'll use your web browser to simulate your circuits.
-    * Copy your code from the `src/main.cpp` file in the root of this project's repository.
-    * Paste it into the Wokwi code editor.
-    * Upload the `diagram.json` file from the root of this project's repository to represent your hardware setup, following the instructions on the "Wokwi Simulation" Wiki page.
-    * Add any required libraries to Wokwi's `libraries` folder by uploading them, also following the instructions on the "Wokwi Simulation" Wiki page.
+5.  **Iterate and Debug:**
+    * Make code or circuit adjustments in VS Code.
+    * Rebuild the project and update `wokwi.toml` if needed.
+    * Re-run the simulation to test your changes.
 
-4.  **Iterate and Debug:**
+## Benefits of Using the Wokwi Extension
 
-    * Use Wokwi to test your code and circuit.
-    * Make necessary code or circuit adjustments in VS Code.
-    * Rebuild the project and update `wokwi.toml` again if needed.
-    * Repeat the copy-paste process to Wokwi for further testing.
-
-## Future Wokwi VS Code Extension (If Available)
-
-If a Wokwi VS Code extension is released in the future, this section will be updated with installation and usage instructions.
-
-* **Installation:**
-    * (Placeholder for future installation instructions)
-* **Usage:**
-    * (Placeholder for future usage instructions)
-
-## Benefits of Using Wokwi
-
-* **Visual Simulation:** Wokwi provides a visual representation of your circuit, making it easier to understand and debug.
-* **Interactive Testing:** You can interact with your circuit in real-time, simulating button presses, sensor inputs, and other events.
-* **Library Support:** Wokwi supports many popular Arduino and ESP32 libraries.
-* **Collaborative Development:** You can share your Wokwi projects with others.
+* **Integrated Simulation:** Simulate your projects directly within VS Code, eliminating the need to switch between applications.
+* **Simplified Workflow:** The extension streamlines the simulation process, making it faster and more efficient.
+* **Visual Debugging:** Use Wokwi's visual simulation to debug your hardware and software.
 
 ## Notes
 
+* Ensure that your `wokwi.toml` file is correctly configured.
+* Refer to the Wokwi extension's documentation for more details and advanced features.
 * Keep your VS Code environment and Wokwi project synchronized.
-* Refer to the Wokwi documentation for detailed information on creating `diagram.json` files and using Wokwi features.
-* This page will be updated if a Wokwi VS Code extension becomes available.
