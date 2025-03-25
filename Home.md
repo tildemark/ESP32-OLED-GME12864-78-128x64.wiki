@@ -32,7 +32,7 @@ This project demonstrates how to connect and display information on a 1.3-inch O
 
 This wiki provides detailed instructions and resources for setting up and using an ESP32 with a 1.3-inch OLED display. It covers hardware connections, software setup for different development environments, simulation using Wokwi, and troubleshooting common issues.
 
-## Components
+## Components (Purchase Links)
 
 * **ESP32 (CH340C, USB Type C):** [Makerlab Electronics](https://www.makerlab-electronics.com/products/type-c-esp32-development-board-30-pins-38-pins?variant=43922035540159)
 * **ESP32 Expansion Board (X0R7 Black):** [Makerlab Electronics](https://www.makerlab-electronics.com/products/expansion-board-for-30pin-38pin-esp32-development-board-terminal-block-type?_pos=1&_psq=esp32+expansion+board&_ss=e&_v=1.0)
