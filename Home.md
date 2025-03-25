@@ -12,6 +12,7 @@ This project demonstrates how to connect and display information on a 1.3-inch O
 2.  **Software Setup:** Choose your preferred development environment and follow the corresponding setup instructions.
     * [Software Setup - Arduino IDE](Software-Setup---Arduino-IDE)
     * [Software Setup - VS Code with PlatformIO](Software-Setup---VS-Code-with-PlatformIO)
+    * [Wokwi VS Code Extension](Wokwi-VS-Code-Extension)
 
 3.  **Simulation:**
 
@@ -29,11 +30,11 @@ This wiki provides detailed instructions and resources for setting up and using 
 
 ## Components
 
-* ESP32 (CH340C, USB Type C)
-* ESP32 Expansion Board (X0R7 Black)
-* OLED Display 1.3-inch White (128x64)
-* Breadboard
-* Jumper wires (4 pcs, Male to Female)
+* **ESP32 (CH340C, USB Type C):** [Makerlab Electronics](https://www.makerlab-electronics.com/products/type-c-esp32-development-board-30-pins-38-pins?variant=43922035540159)
+* **ESP32 Expansion Board (X0R7 Black):** [Makerlab Electronics](https://www.makerlab-electronics.com/products/expansion-board-for-30pin-38pin-esp32-development-board-terminal-block-type?_pos=1&_psq=esp32+expansion+board&_ss=e&_v=1.0)
+* **OLED Display 1.3-inch White (128x64):** [Makerlab Electronics](https://www.makerlab-electronics.com/products/oled-0-96-128x64-i2c?_pos=1&_psq=oled+128&_ss=e&_v=1.0)
+* **Breadboard:** [Makerlab Electronics](https://www.makerlab-electronics.com/) (Search for "breadboard")
+* **Jumper wires (4 pcs, Male to Female):** [Makerlab Electronics](https://www.makerlab-electronics.com/) (Search for "jumper wires")
 
 ## Code
 
@@ -45,4 +46,4 @@ Contributions are welcome! Please feel free to submit pull requests or open issu
 
 ## License
 
-[Your License (e.g., MIT)](LICENSE)
+[GPL-3.0](LICENSE)
