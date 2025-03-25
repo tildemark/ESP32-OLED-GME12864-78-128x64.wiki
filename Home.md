@@ -13,8 +13,12 @@ This project demonstrates how to connect and display information on a 1.3-inch O
     * [Software Setup - Arduino IDE](Software-Setup---Arduino-IDE)
     * [Software Setup - VS Code with PlatformIO](Software-Setup---VS-Code-with-PlatformIO)
 
-3.  **Simulation (Optional):** Simulate your project using Wokwi.
-    * [Wokwi Simulation](Wokwi-Simulation)
+3.  **Simulation:**
+
+    * **Arduino IDE Users:** Simulate your project using the Wokwi online simulator.
+        * [Wokwi Simulation](Wokwi-Simulation)
+    * **VS Code Users:** Learn how to integrate Wokwi with VS Code.
+        * [Wokwi VS Code Extension](Wokwi-VS-Code-Extension)
 
 4.  **Troubleshooting:** Find solutions to common issues.
     * [Troubleshooting](Troubleshooting)
