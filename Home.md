@@ -9,16 +9,20 @@ This project demonstrates how to connect and display information on a 1.3-inch O
 1.  **Hardware Setup:** Learn how to connect your ESP32 to the OLED display.
     * [Hardware Setup](Hardware-Setup)
 
-2.  **Software Setup:** Choose your preferred development environment and follow the corresponding setup instructions.
-    * [Software Setup - Arduino IDE](Software-Setup---Arduino-IDE)
-    * [Software Setup - VS Code with PlatformIO](Software-Setup---VS-Code-with-PlatformIO)
-    * [Wokwi VS Code Extension](Wokwi-VS-Code-Extension)
+2.  **Software Setup:**
+
+    * **Arduino IDE Users:**
+        * Copy the code from the `src/main.cpp` file in this repository.
+        * Paste the code into a new Arduino sketch.
+        * Follow the instructions on the [Arduino IDE Setup](Software-Setup---Arduino-IDE) wiki page.
+    * **VS Code with PlatformIO Users:**
+        * Follow the instructions on the [VS Code with PlatformIO Setup](Software-Setup---VS-Code-with-PlatformIO) wiki page.
 
 3.  **Simulation:**
 
-    * **Arduino IDE Users:** Simulate your project using the Wokwi online simulator.
+    * **Arduino IDE Users:** Simulate the project using the Wokwi online simulator.
         * [Wokwi Simulation](Wokwi-Simulation)
-    * **VS Code Users:** Learn how to integrate Wokwi with VS Code.
+    * **VS Code Users:** Simulate the project using the Wokwi VS Code extension.
         * [Wokwi VS Code Extension](Wokwi-VS-Code-Extension)
 
 4.  **Troubleshooting:** Find solutions to common issues.
@@ -38,7 +42,7 @@ This wiki provides detailed instructions and resources for setting up and using 
 
 ## Code
 
-The code provided in this repository is designed to demonstrate basic functionality. You can modify it to suit your specific needs.
+The code provided in the `src/main.cpp` file demonstrates basic functionality. You can modify it to suit your specific needs.
 
 ## Contributing
 
